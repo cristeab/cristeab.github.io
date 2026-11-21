@@ -7,6 +7,9 @@ As Ph student, my research interests were related to digital signal processing a
 
 # News
 
+November 21st, 2026
+[Air Quality Dashboard v3.0.0](https://github.com/cristeab/aq_dashboard) Added a login page for authenticated access. Added a settings page for configuring monitoring profiles, sensor-health monitoring, language, theme, temperature units, color scheme, and dust-sensor visibility. Added a graphical visualization of the Thom discomfort index.
+
 July 15th, 2026
 [Air Quality Dashboard v2.2.0](https://github.com/cristeab/aq_dashboard) Added the Thom discomfort index, improved the notifications panel, and introduced internationalization support.
 
