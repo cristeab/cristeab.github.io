@@ -3,14 +3,13 @@
     <h1>Independent software, <em>in motion.</em></h1>
     <p class="opening-lede">Open-source work and notes from the intersection of software development, signal processing and networking.</p>
   </div>
-  <aside class="collection-guide" aria-labelledby="collection-guide-title">
-    <h2 id="collection-guide-title">Contents</h2>
-    <nav aria-label="Collection sections">
-      <a href="#updates"><span>Release notes</span><span class="guide-note">01</span></a>
-      <a href="#projects"><span>Open-source work</span><span class="guide-note">02</span></a>
-      <a href="#articles"><span>Articles and research</span><span class="guide-note">03</span></a>
-    </nav>
-  </aside>
+  <a class="project-preview" href="{{ '/assets/images/homepage-preview.png' | relative_url }}" data-preview-open aria-haspopup="dialog" aria-controls="project-image-dialog">
+    <img src="{{ '/assets/images/homepage-preview.png' | relative_url }}" alt="">
+    <span class="project-preview-title">Air Quality Dashboard</span>
+  </a>
+  <dialog class="project-image-dialog" id="project-image-dialog" aria-label="Full-size Air Quality Dashboard screenshot">
+    <img src="{{ '/assets/images/homepage-preview-full.png' | relative_url }}" alt="Screenshot of the Air Quality Dashboard showing air-quality readings and sensor measurements.">
+  </dialog>
 </section>
 
 <section class="featured-release" id="updates" aria-labelledby="latest-release-title">

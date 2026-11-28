@@ -96,7 +96,7 @@
       {
         "name": "ambient-panel",
         "value": "0 10px 26px rgb(30 37 43 / 8%)",
-        "purpose": "Subtle lift for the contents index, featured release, and subscription panel."
+        "purpose": "Subtle lift for the homepage project preview, featured release, and subscription panel."
       }
     ],
     "motion": [
@@ -174,11 +174,12 @@
   ],
   "narrative": {
     "northStar": "The RFC Field Sheet",
-    "overview": "This personal site treats professional work like a clear, well-kept technical record: editorial rather than corporate, structured rather than dashboard-like. Projects and Articles keep the cool paper ground, graphite reading text, quiet rules, and restrained blue wayfinding. The homepage adds a warm ivory and coral editorial treatment to its opening and featured release.\n\nBodoni Moda gives headings a human editorial voice; the homepage title uses an italic coral emphasis while keeping its original wording. A neutral sans-serif keeps longer descriptions comfortable to read. Small monospaced labels add the feel of a numbered field note. Softly rounded white panels and low ambient shadows distinguish only key references, while the biography and links keep the experience personal and approachable.",
+    "overview": "This personal site treats professional work like a clear, well-kept technical record: editorial rather than corporate, structured rather than dashboard-like. Projects and Articles keep the cool paper ground, graphite reading text, quiet rules, and restrained blue wayfinding. The homepage adds a warm ivory and coral editorial treatment to its opening and featured release, paired with a replaceable project screenshot.\n\nBodoni Moda gives headings a human editorial voice; the homepage title uses an italic coral emphasis while keeping its original wording. A neutral sans-serif keeps longer descriptions comfortable to read. Small monospaced labels add the feel of a numbered field note. Softly rounded white panels and low ambient shadows distinguish only key references, while the biography and links keep the experience personal and approachable.",
     "keyCharacteristics": [
       "Cool technical pages with a warm ivory and coral homepage opening.",
       "Editorial serif headings paired with practical sans-serif reading text.",
       "Numbered monospaced labels and clear, rule-separated information.",
+      "A compact, clickable, aspect-ratio-preserving project screenshot with only its title below.",
       "Sparse, softly elevated panels instead of repeated generic cards."
     ],
     "rules": [
@@ -206,6 +207,7 @@
     "dos": [
       "Do keep each route within its palette: cool paper and blue on Projects/Articles; warm ivory and coral on the homepage.",
       "Do use the route's accent for wayfinding and actions, and monospace for concise identifiers and dates.",
+      "Do keep the homepage preview contained, clickable to an in-page full-size view, and easy to replace.",
       "Do preserve the single featured-release panel and native expandable archive as the page's signature structure.",
       "Do respect responsive layouts, visible keyboard focus, native form validation, and reduced-motion preferences."
     ],

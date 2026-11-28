@@ -77,11 +77,11 @@ components:
     rounded: "{rounded.sm}"
     padding: "10px 13px"
     height: "46px"
-  collection-index:
+  homepage-project-preview:
     backgroundColor: "{colors.white-surface}"
     textColor: "{colors.homepage-ink}"
-    rounded: "{rounded.md}"
-    padding: "18px 22px"
+    rounded: "{rounded.lg}"
+    padding: "12px"
   featured-release:
     backgroundColor: "{colors.white-surface}"
     textColor: "{colors.homepage-ink}"
@@ -103,12 +103,13 @@ components:
 
 This personal site treats professional work like a clear, well-kept technical record: editorial rather than corporate, structured rather than dashboard-like. Projects and Articles keep the cool paper ground, graphite reading text, quiet rules, and restrained blue wayfinding. The homepage adds a warm ivory and coral editorial treatment to its opening and featured release.
 
-Bodoni Moda gives headings a human editorial voice; the homepage title uses an italic coral emphasis while keeping its original wording. A neutral sans-serif keeps longer descriptions comfortable to read. Small monospaced labels add the feel of a numbered field note. Softly rounded white panels and low ambient shadows distinguish only key references, while the biography and links keep the experience personal and approachable.
+Bodoni Moda gives headings a human editorial voice; the homepage title uses an italic coral emphasis while keeping its original wording. A neutral sans-serif keeps longer descriptions comfortable to read. Small monospaced labels add the feel of a numbered field note. A softly elevated, replaceable project screenshot anchors the homepage opening, while the biography and links keep the experience personal and approachable.
 
 **Key Characteristics:**
 - Cool technical pages with a warm ivory and coral homepage opening.
 - Editorial serif headings paired with practical sans-serif reading text.
 - Numbered monospaced labels and clear, rule-separated information.
+- A replaceable, fully contained project screenshot anchors the homepage opening.
 - Sparse, softly elevated panels instead of repeated generic cards.
 
 ## Colors
@@ -127,7 +128,7 @@ The palette stays restrained: cool paper and blue support the Projects and Artic
 - **Graphite:** Primary text and strong link-hover text.
 - **Slate Muted:** Supporting descriptions, dates, and footer text.
 - **Quiet Rule:** Dividers and subtle panel borders.
-- **White Surface:** The contents index, featured release, and subscription panel.
+- **White Surface:** The project preview, featured release, and subscription panel.
 - **Field Border:** The email input's visible boundary.
 - **Homepage Ivory:** Homepage page ground and form-field background.
 - **Homepage Ink:** Homepage primary text.
@@ -158,17 +159,17 @@ The palette stays restrained: cool paper and blue support the Projects and Artic
 
 ## Layout
 
-Use a centered content frame capped at 1100px, with 24px side gutters on larger screens and 18px on narrow screens. Long descriptions stay near a 72ch measure. The opening pairs a concise introduction with a contents index; the latest release follows as the primary feature, with the archive and supporting collections below.
+Use a centered content frame capped at 1100px, with 24px side gutters on larger screens and 18px on narrow screens. Long descriptions stay near a 72ch measure. The opening pairs a concise introduction with a compact project preview: only the project title sits below its contained thumbnail, and activating it opens the full-size screenshot in an in-page dialog. The latest release follows as the primary feature, with the archive and supporting collections below.
 
-At 820px, the opening, release, and subscription layouts become single-column. At 620px, navigation stacks beneath the identity, the contents index is removed from the first view, release dates stack with their heading, and collections and form controls use a single column. Preserve generous vertical separation and use thin rules instead of extra containers to group reading content. Keep the warm homepage palette scoped to the home route.
+At 820px, the opening, release, and subscription layouts become single-column. At 620px, navigation stacks beneath the identity, the compact preview remains visible below the introduction, release dates stack with their heading, and collections and form controls use a single column. Keep the thumbnail contained so it can be replaced without cropping or layout changes. The image-only dialog fits the viewport and closes with Escape or a backdrop click. Preserve generous vertical separation and use thin rules instead of extra containers to group reading content. Keep the warm homepage palette scoped to the home route.
 
 ## Elevation & Depth
 
-Depth is restrained and structural: neutral rules define most sections, while a single soft shadow lifts the contents index, featured release, and subscription panel above the paper ground.
+Depth is restrained and structural: neutral rules define most sections, while a single soft shadow lifts the project preview, featured release, and subscription panel above the paper ground.
 
 ### Shadow Vocabulary
 - **Ambient Panel:** `0 10px 26px rgb(30 37 43 / 8%)`; use only on the key white reference panels.
-- **Homepage Panel:** `0 12px 32px rgb(20 20 19 / 10%)`; use for the homepage's contents, featured-release, and subscription panels.
+- **Homepage Panel:** `0 12px 32px rgb(20 20 19 / 10%)`; use for the homepage's project preview, featured-release, and subscription panels.
 
 ### Named Rules
 **The Selective Lift Rule.** Do not add shadows to ordinary lists, archive rows, or text sections.
@@ -185,7 +186,7 @@ Use subtle rounded rectangles for the few elevated panels and smaller radii for 
 - **Hover / Focus:** Hover darkens the primary action; interactive elements use a visible 3px focus outline with offset.
 
 ### Cards / Containers
-- **Collection index:** White surface, 12px radius, subtle border and ambient shadow; its rows are separated by rules.
+- **Project preview:** Compact white link card with an 88-by-128px contained thumbnail and only the project title beneath it. Activating the card opens only `assets/images/homepage-preview-full.png`, scaled to use the available viewport, in an in-page dialog. Replace the full-size image independently of `assets/images/homepage-preview.png`, which remains the thumbnail; update the image alt text and title in `README.md` if the new image shows different content.
 - **Featured release:** White surface, 14px radius, subtle border and ambient shadow. Keep its section number, title, date, summary, and project action legible as one primary entry.
 - **Subscription panel:** Reuse the featured panel's surface treatment; do not extend card styling to ordinary content.
 
