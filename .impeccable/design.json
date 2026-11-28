@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T22:01:46Z",
+  "title": "Design System: The RFC Field Sheet",
+  "extensions": {
+    "colorMeta": {
+      "wayfinding-blue": {
+        "role": "primary",
+        "displayName": "Wayfinding Blue",
+        "tonalRamp": ["#040c14", "#112333", "#223d55", "#33597a", "#537594", "#7893ab", "#b0c0cf", "#ebeff3"]
+      },
+      "cool-paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "tonalRamp": ["#0b0b0b", "#212222", "#3a3a3b", "#555556", "#717172", "#8e8f90", "#bdbebe", "#edeeef"]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "tonalRamp": ["#080c0f", "#1c2328", "#353b41", "#50565b", "#6d7277", "#8c9093", "#bbbec0", "#eeeeef"]
+      },
+      "slate-muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "tonalRamp": ["#090b0d", "#1e2225", "#353c40", "#4e575d", "#69737b", "#889097", "#b9bec2", "#edeff0"]
+      },
+      "quiet-rule": {
+        "role": "neutral",
+        "displayName": "Quiet Rule",
+        "tonalRamp": ["#0a0b0c", "#202223", "#393b3c", "#535658", "#6e7275", "#8b9093", "#b9bfc3", "#ebeff1"]
+      },
+      "white-surface": {
+        "role": "neutral",
+        "displayName": "White Surface",
+        "tonalRamp": ["#0b0b0b", "#222222", "#3a3a3a", "#555555", "#717171", "#8f8f8f", "#bebebe", "#eeeeee"]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field Border",
+        "tonalRamp": ["#0a0b0c", "#202224", "#373b3e", "#51565a", "#6c7377", "#889096", "#b6bfc5", "#eceff0"]
+      },
+      "homepage-ivory": {
+        "role": "neutral",
+        "displayName": "Homepage Ivory",
+        "tonalRamp": ["#0B0B0B", "#222221", "#3B3A39", "#565554", "#727170", "#908F8D", "#BEBEBB", "#EFEEEB"]
+      },
+      "homepage-ink": {
+        "role": "neutral",
+        "displayName": "Homepage Ink",
+        "tonalRamp": ["#0B0B0A", "#222221", "#3A3A3A", "#555554", "#717171", "#8F8F8E", "#BEBEBD", "#EEEEEE"]
+      },
+      "homepage-copy": {
+        "role": "neutral",
+        "displayName": "Homepage Copy",
+        "tonalRamp": ["#0B0B0A", "#222220", "#3B3B38", "#555553", "#72726F", "#8F8F8D", "#BEBEBC", "#EEEEEE"]
+      },
+      "homepage-rule": {
+        "role": "neutral",
+        "displayName": "Homepage Rule",
+        "tonalRamp": ["#0B0B0A", "#22221F", "#3B3B37", "#565551", "#73726C", "#918F88", "#C0BEB5", "#EFEEEB"]
+      },
+      "homepage-clay": {
+        "role": "secondary",
+        "displayName": "Homepage Clay",
+        "tonalRamp": ["#170603", "#38160C", "#5D2919", "#843E28", "#AD5438", "#C27A63", "#DEB2A4", "#F7ECE8"]
+      },
+      "homepage-title-clay": {
+        "role": "secondary",
+        "displayName": "Homepage Title Clay",
+        "tonalRamp": ["#150703", "#35190F", "#582D1E", "#7E422E", "#A6593F", "#D07150", "#EAAD98", "#FBEAE5"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Editorial Display",
+        "purpose": "Page and section openings."
+      },
+      "headline": {
+        "displayName": "Release and Section Headlines",
+        "purpose": "Featured release and supporting section headings."
+      },
+      "body": {
+        "displayName": "Reading Text",
+        "purpose": "Biography, summaries, and longer descriptions."
+      },
+      "label": {
+        "displayName": "Field Labels",
+        "purpose": "Compact identifiers, dates, and wayfinding details."
+      },
+      "navigation": {
+        "displayName": "Navigation Links",
+        "purpose": "Compact site navigation."
+      }
+    },
+    "shadows": [
+      {
+        "name": "ambient-panel",
+        "value": "0 10px 26px rgb(30 37 43 / 8%)",
+        "purpose": "Subtle lift for the contents index, featured release, and subscription panel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "archive-disclosure",
+        "value": "260ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Gentle opening of the yearly archive."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Near-instant transitions and animations when reduced motion is requested."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "820px"
+      },
+      {
+        "name": "mobile",
+        "value": "620px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "primary-button",
+      "description": "The existing subscription action.",
+      "html": "<button class=\"ds-button\" type=\"button\">Subscribe</button>",
+      "css": ".ds-button { min-height: 46px; padding: 10px 18px; border: 1px solid var(--accent); border-radius: var(--control-radius); color: var(--wall); background: var(--accent); font: inherit; font-weight: 650; cursor: pointer; } .ds-button:hover { border-color: var(--ink); background: var(--ink); } .ds-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }"
+    },
+    {
+      "name": "Text Action",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Compact outlined action for a featured project link.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">View project</a>",
+      "css": ".ds-text-link { display: inline-block; margin-top: 11px; padding: 7px 12px; border: 1px solid var(--accent); border-radius: var(--control-radius); color: var(--accent); font-weight: 650; text-decoration: none; } .ds-text-link:hover { color: var(--ink); border-color: var(--ink); } .ds-text-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }"
+    },
+    {
+      "name": "Email Field",
+      "kind": "input",
+      "refersTo": "email-field",
+      "description": "Native email input used by the subscription form.",
+      "html": "<label class=\"ds-email-label\" for=\"ds-email\">Email address<input class=\"ds-email\" id=\"ds-email\" type=\"email\" placeholder=\"you@example.com\"></label>",
+      "css": ".ds-email-label { display: grid; gap: 6px; color: var(--ink); font: inherit; } .ds-email { min-width: 0; min-height: 46px; padding: 10px 13px; border: 1px solid #aeb8bf; border-radius: var(--control-radius); color: var(--ink); background: var(--wall); font: inherit; } .ds-email:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "homepage-navigation-link",
+      "description": "Compact links for the main site sections.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav-link\" href=\"#\">Updates</a><a class=\"ds-nav-link\" href=\"#\" aria-current=\"page\">Projects</a><a class=\"ds-nav-link\" href=\"#\">Articles</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; } .ds-nav-link { padding: 5px 0; border-bottom: 1px solid transparent; color: var(--accent); font: 13px/1.65 var(--body); text-decoration: none; } .ds-nav-link:hover, .ds-nav-link[aria-current=\"page\"] { border-color: var(--accent); } .ds-nav-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }"
+    },
+    {
+      "name": "Featured Release",
+      "kind": "card",
+      "refersTo": "featured-release",
+      "description": "The single, prominent current release entry.",
+      "html": "<article class=\"ds-release\"><span class=\"ds-release-id\">01 / RELEASE</span><h2><a href=\"#\">Latest project release</a></h2><time>Release date</time><p>A concise, factual summary of the release.</p></article>",
+      "css": ".ds-release { padding: 24px; border: 1px solid var(--rule); border-radius: var(--panel-radius); color: var(--ink); background: var(--surface); box-shadow: var(--panel-shadow); } .ds-release-id { color: var(--accent); font: 11px/1.4 var(--mono); letter-spacing: 0.06em; } .ds-release h2 { margin: 10px 0 0; font: 500 clamp(26px, 2.7vw, 32px)/1.15 var(--display); } .ds-release h2 a { color: var(--ink); text-decoration: none; } .ds-release h2 a:hover { color: var(--accent); text-decoration: underline; } .ds-release h2 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; } .ds-release time { color: var(--muted); font: 12px var(--mono); } .ds-release p { color: var(--muted); }"
+    },
+    {
+      "name": "Yearly Release Archive",
+      "kind": "custom",
+      "refersTo": "archive-disclosure",
+      "description": "Native, expandable history grouped by year.",
+      "html": "<details class=\"ds-archive\"><summary>Earlier releases</summary><div class=\"ds-archive-content\"><h3>2025</h3><p>Release entries separated by quiet rules.</p></div></details>",
+      "css": ".ds-archive { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); color: var(--ink); } .ds-archive summary { display: flex; justify-content: space-between; padding: 15px 0; color: var(--accent); cursor: pointer; font: 650 16px/1.65 var(--body); list-style: none; } .ds-archive summary::-webkit-details-marker { display: none; } .ds-archive summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; } .ds-archive-content { padding-bottom: 18px; } .ds-archive[open] .ds-archive-content { animation: ds-reveal 260ms cubic-bezier(0.16, 1, 0.3, 1) both; } .ds-archive-content h3 { color: var(--accent); font: 500 25px/1.2 var(--display); } .ds-archive-content p { padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); } @keyframes ds-reveal { from { clip-path: inset(0 0 100% 0); opacity: 0.2; } to { clip-path: inset(0); opacity: 1; } } @media (prefers-reduced-motion: reduce) { .ds-archive[open] .ds-archive-content { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The RFC Field Sheet",
+    "overview": "This personal site treats professional work like a clear, well-kept technical record: editorial rather than corporate, structured rather than dashboard-like. Projects and Articles keep the cool paper ground, graphite reading text, quiet rules, and restrained blue wayfinding. The homepage adds a warm ivory and coral editorial treatment to its opening and featured release.\n\nBodoni Moda gives headings a human editorial voice; the homepage title uses an italic coral emphasis while keeping its original wording. A neutral sans-serif keeps longer descriptions comfortable to read. Small monospaced labels add the feel of a numbered field note. Softly rounded white panels and low ambient shadows distinguish only key references, while the biography and links keep the experience personal and approachable.",
+    "keyCharacteristics": [
+      "Cool technical pages with a warm ivory and coral homepage opening.",
+      "Editorial serif headings paired with practical sans-serif reading text.",
+      "Numbered monospaced labels and clear, rule-separated information.",
+      "Sparse, softly elevated panels instead of repeated generic cards."
+    ],
+    "rules": [
+      {
+        "name": "The Quiet Blue Rule",
+        "body": "Use blue to orient or invite action on Projects and Articles; keep large surfaces neutral.",
+        "section": "colors"
+      },
+      {
+        "name": "The Homepage Accent Rule",
+        "body": "Keep the warm ivory and coral treatment on the homepage; Projects and Articles retain the cool paper and blue palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Rule",
+        "body": "Reserve the serif for display hierarchy; keep reading text and functional labels in sans-serif or monospace.",
+        "section": "typography"
+      },
+      {
+        "name": "The Selective Lift Rule",
+        "body": "Do not add shadows to ordinary lists, archive rows, or text sections.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep each route within its palette: cool paper and blue on Projects/Articles; warm ivory and coral on the homepage.",
+      "Do use the route's accent for wayfinding and actions, and monospace for concise identifiers and dates.",
+      "Do preserve the single featured-release panel and native expandable archive as the page's signature structure.",
+      "Do respect responsive layouts, visible keyboard focus, native form validation, and reduced-motion preferences."
+    ],
+    "donts": [
+      "Don't turn every project, article, or release into a repeated floating card.",
+      "Don't use large saturated color fields, dashboard chrome, or decorative gradients.",
+      "Don't mix the homepage's warm/coral treatment into Projects and Articles.",
+      "Don't replace the native archive or invent content, claims, or destinations."
+    ]
+  }
+}

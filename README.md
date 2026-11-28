@@ -1,156 +1,213 @@
-# Introduction
-
-I am an experienced software engineer in cross-platform application development. My main interests lie at the intersection between software development and networking. 
-I am developer/maintainer for [several open-source projects](projects.md). Also, I am writing [articles on software engineering topics](articles.md).
-
-As Ph student, my research interests were related to digital signal processing and their application to multiple access systems. Samples of my work as researcher can be found [here](https://sites.google.com/site/cristeab/).
-
-# News
-
-November 28th, 2026
-[Air Quality Dashboard v3.1.0](https://github.com/cristeab/aq_dashboard) Configurable WHO UV Index and Sensirion VOC Index profiles, dashboard panels, settings, and notifications. Updated AQI and comfort profiles, including Korea C24E averaging and revised official thresholds. Improved mobile dashboard layout and settings/notifications pages.
-
-November 21st, 2026
-[Air Quality Dashboard v3.0.0](https://github.com/cristeab/aq_dashboard) Added a login page for authenticated access. Added a settings page for configuring monitoring profiles, sensor-health monitoring, language, theme, temperature units, color scheme, and dust-sensor visibility. Added a graphical visualization of the Thom discomfort index.
-
-July 15th, 2026
-[Air Quality Dashboard v2.2.0](https://github.com/cristeab/aq_dashboard) Added the Thom discomfort index, improved the notifications panel, and introduced internationalization support.
-
-June 19th, 2026
-[FiscalRecords v1.2.432](https://github.com/cristeab/EvidentaFiscala/releases/tag/v1.2.432) Add a Claude AI assistant skill to compute the three annual fiscal obligations for a Romanian Persoană Fizică Autorizată (PFA): income tax, CAS and CASS. The associated Wiki page can be found [here](https://github.com/cristeab/EvidentaFiscala/wiki/Claude-Skill).
-
-June 16th, 2026
-[FiscalRecords v1.2.428](https://github.com/cristeab/EvidentaFiscala/releases/tag/v1.2428) Add toolbar button to change the rows order, the table is correctly refreshed when a new row is added. 
-
-June 15th, 2026
-[Air Quality Dashboard v2.1.0](https://github.com/cristeab/aq_dashboard) Improved page layout for both desktop and mobile. Nginx acts as a reverse proxy to enable SSL and customize the server URL.
-
-June 2nd, 2026
-[FiscalRecords v1.2.418](https://github.com/cristeab/EvidentaFiscala/releases) has been released with support for macOS, Windows and Linux. Ledgers can be automatically backed up into a git repository and the exchange rates are taken from official servers.
-
-January 1st 2026
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) Add support for Winsen ZE07 sensor to read Carbon Monoxide (CO) concentration in PPM.
-
-December 29th 2025
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) Add support for Renesas ZMOD4510 sensor to read Ozone (O3) and Nitrate Dioxide (NO2) concentrations in PPB.
-
-November 23rd 2025
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) Add support for Airthings Corentium Home 2 such that Radon data can be read over Bluetooth Low Energy (BLE) link and shown in real time.
-
-November 15th, 2025
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) The user interface is reorganized such that air pollutants are grouped in the right column and the environment parameters in the left column. The sensor service is restarted automatically if no data is read from the sensor within a defined interval. Add support for the most important air pollutants.
-
-August 31st, 2025
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) Implemented a notification system for real-time sensor data monitoring. Notifications are triggered when a sensor value falls within a defined interval and are displayed in a notifications dropdown accessed via the notifications button.
-
-May 4th, 2025
-[Air Quality Data Analysis](https://github.com/cristeab/aq_data_analysis) Python script for the analysis of historical Air Quality (AQ) data provided by the [Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) project.
-
-April 20th, 2025
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) Development platform for air quality monitoring. Multiple sensors are used to monitor the air quality and other environmental parameters: air quality sensors, noise sensor, temperature/pressure/humidity sensor. The sensors can be connected on USB ports of a PC running Debian.
-
-March 2nd, 2025
-[Air Quality Dashboard](https://github.com/cristeab/aq_dashboard) Web server for presenting the air quality data obtained from a pair of sensors.
-
-February 15th, 2025
-[10 minutes Air Quality Index (AQI) Computation](https://github.com/cristeab/plantower) Python scripts for reading data from multiple air quality sensors in passive mode and computing the AQI.
-
-October 1st, 2024
-[FiscalRecords v1.1.169](https://github.com/cristeab/EvidentaFiscala/releases) has been released with support for macOS and Windows.
-
-# Subscribe
-
-Stay informed about new releases
-
-<style>
-    .followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview {
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: center !important;
-  margin-top: 30px !important;
-  padding: clamp(17px, 5%, 40px) clamp(17px, 7%, 50px) !important;
-  max-width: none !important;
-  border-radius: 6px !important;
-  box-shadow: 0 5px 25px rgba(34, 60, 47, 0.25) !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview,
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview *{
-  box-sizing: border-box !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-heading {
-  width: 100% !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-heading h5{
-  margin-top: 0 !important;
-  margin-bottom: 0 !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-input-field {
-  margin-top: 20px !important;
-  width: 100% !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-input-field input {
-  width: 100% !important;
-  height: 40px !important;
-  border-radius: 6px !important;
-  border: 2px solid #e9e8e8 !important;
-  background-color: #fff;
-  outline: none !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-input-field input {
-  color: #000000 !important;
-  font-family: "Montserrat" !important;
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 20px;
-  text-align: center;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-input-field input::placeholder {
-  color: #000000 !important;
-  opacity: 1 !important;
-}
-
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-input-field input:-ms-input-placeholder {
-  color: #000000 !important;
-}
-
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-input-field input::-ms-input-placeholder {
-  color: #000000 !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-submit-button {
-  margin-top: 10px !important;
-  width: 100% !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-submit-button button {
-  width: 100% !important;
-  height: 40px !important;
-  border: 0 !important;
-  border-radius: 6px !important;
-  line-height: 0px !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .form-preview .preview-submit-button button:hover {
-  cursor: pointer !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .powered-by-line {
-  color: #231f20 !important;
-  font-family: "Montserrat" !important;
-  font-size: 13px !important;
-  font-weight: 400 !important;
-  line-height: 25px !important;
-  text-align: center !important;
-  text-decoration: none !important;
-  display: flex !important;
-  width: 100% !important;
-  justify-content: center !important;
-  align-items: center !important;
-  margin-top: 10px !important;
-}
-.followit--follow-form-container[attr-a][attr-b][attr-c][attr-d][attr-e][attr-f] .powered-by-line img {
-  margin-left: 10px !important;
-  height: 1.13em !important;
-  max-height: 1.13em !important;
-}
-
-  </style>
-  <div class="followit--follow-form-container" attr-a attr-b attr-c attr-d attr-e attr-f>
-    <form data-v-ae1c04b2="" action="https://api.follow.it/subscription-form/ZzJqYmhoaHpjbklKNkt6dVhBZkduOWZpMUtlQURZN3RoRCthb2JYaVFTRGQ0eGQxdFJ4bVFmMzFuRXhzdEE2djBWcVJjODZRWk80MFZMa1dmS1NvVzh5M0NyRUFYL3oya3d3Q3pmZEEyMEtkWFQyN1daQ29OWnN2WkNlUTRpYjh8K1Ayems5clp0S1g0dkVTOXJlVE44dHdTTzFJcW91MEpZaXlDcStGSU4vWT0=/21" method="post"><div data-v-ae1c04b2="" class="form-preview" style="background-color: rgb(255, 255, 255); border-style: solid; border-width: 1px; border-color: rgb(204, 204, 204); position: relative;"><div data-v-ae1c04b2="" class="preview-heading"><h5 data-v-ae1c04b2="" style="font-family: Arial; font-weight: bold; color: rgb(0, 0, 0); font-size: 16px; text-align: center; text-transform: none !important;">Get new posts by email:</h5></div><div data-v-ae1c04b2="" class="preview-input-field"><input data-v-ae1c04b2="" type="email" name="email" required="" placeholder="Enter your email" spellcheck="false" style="font-family: Arial; font-weight: normal; color: rgb(0, 0, 0); font-size: 14px; text-align: center; background-color: rgb(255, 255, 255); text-transform: none !important;"></div><div data-v-ae1c04b2="" class="preview-submit-button"><button data-v-ae1c04b2="" type="submit" style="font-family: Arial; font-weight: bold; color: rgb(255, 255, 255); font-size: 16px; text-align: center; background-color: rgb(0, 0, 0); text-transform: none !important;">Subscribe</button></div></div></form><a href="https://follow.it" class="powered-by-line">Powered by <img src="https://follow.it/images/colored-logo.svg" alt="follow.it" height="17px"/></a>
+<section class="opening">
+  <div class="opening-copy">
+    <h1>Independent software, <em>in motion.</em></h1>
+    <p class="opening-lede">Open-source work and notes from the intersection of software development, signal processing and networking.</p>
   </div>
+  <aside class="collection-guide" aria-labelledby="collection-guide-title">
+    <h2 id="collection-guide-title">Contents</h2>
+    <nav aria-label="Collection sections">
+      <a href="#updates"><span>Release notes</span><span class="guide-note">01</span></a>
+      <a href="#projects"><span>Open-source work</span><span class="guide-note">02</span></a>
+      <a href="#articles"><span>Articles and research</span><span class="guide-note">03</span></a>
+    </nav>
+  </aside>
+</section>
+
+<section class="featured-release" id="updates" aria-labelledby="latest-release-title">
+  <div class="section-id">01 / NOW</div>
+  <div class="release-copy">
+    <div class="release-heading">
+      <h2 id="latest-release-title"><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard v3.1.0</a></h2>
+      <time class="release-date" datetime="2026-11-28">28 Nov 2026</time>
+    </div>
+    <p>Configurable WHO UV Index and Sensirion VOC Index profiles, dashboard panels, settings, and notifications. Updated AQI and comfort profiles, including Korea C24E averaging and revised official thresholds. Improved mobile dashboard layout and settings/notifications pages.</p>
+    <a class="text-link" href="https://github.com/cristeab/aq_dashboard">Open the project</a>
+  </div>
+</section>
+
+<section class="recent-updates" aria-labelledby="recent-updates-title">
+  <div class="section-head">
+    <span class="section-id">02 / LOG</span>
+    <h2 id="recent-updates-title">Earlier updates</h2>
+  </div>
+  <ul class="update-list">
+    <li class="update-item">
+      <time datetime="2026-11-21">21 Nov 2026</time>
+      <div>
+        <h3><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard v3.0.0</a></h3>
+        <p>Added a login page for authenticated access. Added a settings page for configuring monitoring profiles, sensor-health monitoring, language, theme, temperature units, color scheme, and dust-sensor visibility. Added a graphical visualization of the Thom discomfort index.</p>
+      </div>
+    </li>
+    <li class="update-item">
+      <time datetime="2026-07-15">15 Jul 2026</time>
+      <div>
+        <h3><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard v2.2.0</a></h3>
+        <p>Added the Thom discomfort index, improved the notifications panel, and introduced internationalization support.</p>
+      </div>
+    </li>
+  </ul>
+
+  <details class="archive">
+    <summary>Browse the complete update archive</summary>
+    <div class="archive-content">
+      <section class="archive-year" aria-labelledby="archive-2026">
+        <h3 id="archive-2026">2026</h3>
+        <ul class="update-list">
+          <li class="update-item">
+            <time datetime="2026-06-19">19 Jun 2026</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/EvidentaFiscala/releases/tag/v1.2.432">FiscalRecords v1.2.432</a></h4>
+              <p>Add a Claude AI assistant skill to compute the three annual fiscal obligations for a Romanian Persoană Fizică Autorizată (PFA): income tax, CAS and CASS. The associated <a href="https://github.com/cristeab/EvidentaFiscala/wiki/Claude-Skill">Wiki page</a> has more details.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2026-06-16">16 Jun 2026</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/EvidentaFiscala/releases/tag/v1.2428">FiscalRecords v1.2.428</a></h4>
+              <p>Add toolbar button to change the rows order, the table is correctly refreshed when a new row is added.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2026-06-15">15 Jun 2026</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard v2.1.0</a></h4>
+              <p>Improved page layout for both desktop and mobile. Nginx acts as a reverse proxy to enable SSL and customize the server URL.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2026-06-02">2 Jun 2026</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/EvidentaFiscala/releases">FiscalRecords v1.2.418</a></h4>
+              <p>Released with support for macOS, Windows and Linux. Ledgers can be automatically backed up into a git repository and the exchange rates are taken from official servers.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2026-01-01">1 Jan 2026</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>Add support for Winsen ZE07 sensor to read Carbon Monoxide (CO) concentration in PPM.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="archive-year" aria-labelledby="archive-2025">
+        <h3 id="archive-2025">2025</h3>
+        <ul class="update-list">
+          <li class="update-item">
+            <time datetime="2025-12-29">29 Dec 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>Add support for Renesas ZMOD4510 sensor to read Ozone (O3) and Nitrate Dioxide (NO2) concentrations in PPB.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-11-23">23 Nov 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>Add support for Airthings Corentium Home 2 such that Radon data can be read over Bluetooth Low Energy (BLE) link and shown in real time.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-11-15">15 Nov 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>The user interface is reorganized such that air pollutants are grouped in the right column and the environment parameters in the left column. The sensor service is restarted automatically if no data is read from the sensor within a defined interval. Add support for the most important air pollutants.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-08-31">31 Aug 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>Implemented a notification system for real-time sensor data monitoring. Notifications are triggered when a sensor value falls within a defined interval and are displayed in a notifications dropdown accessed via the notifications button.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-05-04">4 May 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_data_analysis">Air Quality Data Analysis</a></h4>
+              <p>Python script for the analysis of historical Air Quality (AQ) data provided by the <a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a> project.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-04-20">20 Apr 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>Development platform for air quality monitoring. Multiple sensors are used to monitor the air quality and other environmental parameters: air quality sensors, noise sensor, temperature/pressure/humidity sensor. The sensors can be connected on USB ports of a PC running Debian.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-03-02">2 Mar 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></h4>
+              <p>Web server for presenting the air quality data obtained from a pair of sensors.</p>
+            </div>
+          </li>
+          <li class="update-item">
+            <time datetime="2025-02-15">15 Feb 2025</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/plantower">10 minutes Air Quality Index (AQI) Computation</a></h4>
+              <p>Python scripts for reading data from multiple air quality sensors in passive mode and computing the AQI.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="archive-year" aria-labelledby="archive-2024">
+        <h3 id="archive-2024">2024</h3>
+        <ul class="update-list">
+          <li class="update-item">
+            <time datetime="2024-10-01">1 Oct 2024</time>
+            <div>
+              <h4><a href="https://github.com/cristeab/EvidentaFiscala/releases">FiscalRecords v1.1.169</a></h4>
+              <p>Released with support for macOS and Windows.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </details>
+</section>
+
+<section class="collections" aria-label="Projects and writing">
+  <section class="collection" id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Open-source work</h2>
+    <p>Projects in air-quality monitoring, fiscal records, and communications.</p>
+    <ul class="collection-list">
+      <li><a href="https://github.com/cristeab/aq_dashboard">Air Quality Dashboard</a></li>
+      <li><a href="https://github.com/cristeab/EvidentaFiscala">FiscalRecords</a></li>
+      <li><a href="https://github.com/cristeab/bcphone">BCPhone</a></li>
+    </ul>
+    <a class="text-link" href="{{ '/projects.html' | relative_url }}">Browse all projects</a>
+  </section>
+  <section class="collection" id="articles" aria-labelledby="articles-title">
+    <h2 id="articles-title">Writing and research</h2>
+    <p>Articles on software engineering, networking, and signal processing.</p>
+    <ul class="collection-list">
+      <li><a href="https://cristeab.medium.com/building-an-air-quality-monitoring-station-ba74098f0528">Building an Air Quality Monitoring Station</a></li>
+      <li><a href="https://medium.com/@cristeab/it-library-for-numerical-simulations-905a7bf442ff">IT++ Library for Numerical Simulations</a></li>
+    </ul>
+    <a class="text-link" href="{{ '/articles.html' | relative_url }}">Browse all articles</a>
+  </section>
+</section>
+
+<section class="profile-details" id="about" aria-labelledby="research-title">
+  <h2 id="research-title">Background and research</h2>
+  <p>I am a developer and maintainer for several <a href="{{ '/projects.html' | relative_url }}">open-source projects</a>, and I write <a href="{{ '/articles.html' | relative_url }}">articles on software engineering topics</a>.</p>
+  <p>As a PhD student, my research interests were related to digital signal processing and its application to multiple access systems. Samples of my work as a researcher can be found <a href="https://sites.google.com/site/cristeab/">here</a>.</p>
+</section>
+
+<section class="subscribe-section" id="subscribe" aria-labelledby="subscribe-title">
+  <div>
+    <h2 id="subscribe-title">Subscribe</h2>
+    <p>Stay informed about new releases.</p>
+  </div>
+  <div class="subscribe-panel">
+    <form class="subscribe-form" action="https://api.follow.it/subscription-form/ZzJqYmhoaHpjbklKNkt6dVhBZkduOWZpMUtlQURZN3RoRCthb2JYaVFTRGQ0eGQxdFJ4bVFmMzFuRXhzdEE2djBWcVJjODZRWk80MFZMa1dmS1NvVzh5M0NyRUFYL3oya3d3Q3pmZEEyMEtkWFQyN1daQ29OWnN2WkNlUTRpYjh8K1Ayems5clp0S1g0dkVTOXJlVE44dHdTTzFJcW91MEpZaXlDcStGSU4vWT0=/21" method="post">
+      <label class="visually-hidden" for="subscription-email">Email address</label>
+      <input id="subscription-email" type="email" name="email" autocomplete="email" required placeholder="Enter your email">
+      <button type="submit">Subscribe</button>
+    </form>
+    <a class="provider-credit" href="https://follow.it">Powered by follow.it</a>
+  </div>
+</section>
