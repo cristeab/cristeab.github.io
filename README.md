@@ -7,6 +7,9 @@ As Ph student, my research interests were related to digital signal processing a
 
 # News
 
+November 28th, 2026
+[Air Quality Dashboard v3.1.0](https://github.com/cristeab/aq_dashboard) Configurable WHO UV Index and Sensirion VOC Index profiles, dashboard panels, settings, and notifications. Updated AQI and comfort profiles, including Korea C24E averaging and revised official thresholds. Improved mobile dashboard layout and settings/notifications pages.
+
 November 21st, 2026
 [Air Quality Dashboard v3.0.0](https://github.com/cristeab/aq_dashboard) Added a login page for authenticated access. Added a settings page for configuring monitoring profiles, sensor-health monitoring, language, theme, temperature units, color scheme, and dust-sensor visibility. Added a graphical visualization of the Thom discomfort index.
 
